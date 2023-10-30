@@ -27,3 +27,5 @@ To add a custom mesh you must put it in the startup_scripts section. This sectio
 ```
 StartupEvents.registry('item', event => { event.create("example_mesh", "mechanicalmachinery:mesh").color(0, 0x2a2c8b).displayName("Example Mesh") })
 ```
+
+Any mesh's created with this method will automatically have a parent model of the default mesh meaning you can just specify a colour to make it look different. You can override if wanted by its recommended to use the parent still as that's what the rendering in the sifter knows how to render.
